@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kkssww0400-lgtm.github.io/sungwon/sitemap.xml
