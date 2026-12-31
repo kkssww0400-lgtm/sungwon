@@ -693,8 +693,8 @@
   @media (max-width: 860px){
     .hero__scrim{
       background:
-        linear-gradient(180deg, rgba(6,11,20,.86) 0%, rgba(6,11,20,.78) 40%, rgba(6,11,20,.86) 78%, #060B14 100%),
-        linear-gradient(90deg, rgba(6,11,20,.55) 0%, rgba(6,11,20,.15) 100%);
+        linear-gradient(180deg, rgba(6,11,20,.82) 0%, rgba(6,11,20,.7) 38%, rgba(6,11,20,.84) 78%, #060B14 100%),
+        linear-gradient(90deg, rgba(6,11,20,.5) 0%, rgba(6,11,20,.08) 100%);
     }
     .hero__bg{background-position:66% center;}
   }
@@ -1102,16 +1102,9 @@
   function onCopied(ok) {
     showToast(ok ? '매장 주소가 복사되었습니다' : '주소: ' + ADDR);
     if (btn) {
-      var sub = btn.querySelector('.action__sub');
-      if (ok) {
-        btn.classList.add('is-copied');
-        if (sub) sub.textContent = '복사 완료 ✓';
-      }
+      if (ok) btn.classList.add('is-copied');
       clearTimeout(resetTimer);
-      resetTimer = setTimeout(function () {
-        btn.classList.remove('is-copied');
-        if (sub) sub.textContent = ADDR;
-      }, 3200);
+      resetTimer = setTimeout(function () { btn.classList.remove('is-copied'); }, 3200);
     }
   }
 
